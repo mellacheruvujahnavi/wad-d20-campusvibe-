@@ -1,0 +1,166 @@
+[
+  {
+    "_id": "u1",
+    "name": "Meera Nair",
+    "handle": "meera.codes",
+    "email": "meera@campusvibe.test",
+    "role": "STUDENT",
+    "branch": "CSE",
+    "year": 2,
+    "bio": "Lateral entry, new here. Learning React. Will trade dosa for DSA help.",
+    "interests": [
+      "CODING",
+      "BADMINTON",
+      "MUSIC"
+    ],
+    "avatar": "🐼",
+    "colour": "mint"
+  },
+  {
+    "_id": "u2",
+    "name": "Rahul Varma",
+    "handle": "rahul.dev",
+    "email": "rahul@campusvibe.test",
+    "role": "STUDENT",
+    "branch": "CSE",
+    "year": 2,
+    "bio": "Coding Club. Breaking things so you don’t have to.",
+    "interests": [
+      "CODING",
+      "GAMING",
+      "CRICKET"
+    ],
+    "avatar": "🦊",
+    "colour": "peach"
+  },
+  {
+    "_id": "u3",
+    "name": "Ananya Rao",
+    "handle": "ananya.r",
+    "email": "ananya@campusvibe.test",
+    "role": "STUDENT",
+    "branch": "ECE",
+    "year": 2,
+    "bio": "Badminton, sketching, too many playlists.",
+    "interests": [
+      "BADMINTON",
+      "ART",
+      "MUSIC"
+    ],
+    "avatar": "🐰",
+    "colour": "lilac"
+  },
+  {
+    "_id": "u4",
+    "name": "Farhan Ali",
+    "handle": "farhan.clicks",
+    "email": "farhan@campusvibe.test",
+    "role": "STUDENT",
+    "branch": "MECH",
+    "year": 3,
+    "bio": "Photography Club. I take the photos, you take the credit.",
+    "interests": [
+      "PHOTOGRAPHY",
+      "TRAVEL",
+      "FOOD"
+    ],
+    "avatar": "🐯",
+    "colour": "sky"
+  },
+  {
+    "_id": "u5",
+    "name": "Divya Menon",
+    "handle": "divya.sings",
+    "email": "divya@campusvibe.test",
+    "role": "STUDENT",
+    "branch": "EEE",
+    "year": 2,
+    "bio": "Music Club vocals. Open mic every month.",
+    "interests": [
+      "MUSIC",
+      "DANCE",
+      "FOOD"
+    ],
+    "avatar": "🐨",
+    "colour": "lemon"
+  },
+  {
+    "_id": "u6",
+    "name": "Karthik Reddy",
+    "handle": "karthik.k",
+    "email": "karthik@campusvibe.test",
+    "role": "STUDENT",
+    "branch": "CSE",
+    "year": 3,
+    "bio": "Cricket captain, CSE B. Gym at 6 a.m., don’t ask.",
+    "interests": [
+      "CRICKET",
+      "BADMINTON",
+      "FITNESS"
+    ],
+    "avatar": "🦁",
+    "colour": "peach"
+  },
+  {
+    "_id": "u7",
+    "name": "Sneha Iyer",
+    "handle": "sneha.designs",
+    "email": "sneha@campusvibe.test",
+    "role": "STUDENT",
+    "branch": "IT",
+    "year": 2,
+    "bio": "UI design and badminton. Figma tabs: 37.",
+    "interests": [
+      "ART",
+      "BADMINTON",
+      "CODING"
+    ],
+    "avatar": "🦄",
+    "colour": "pink"
+  },
+  {
+    "_id": "u8",
+    "name": "Arjun Das",
+    "handle": "arjun.reads",
+    "email": "arjun@campusvibe.test",
+    "role": "STUDENT",
+    "branch": "CSE",
+    "year": 4,
+    "bio": "Final year. Placement tips, book reviews, mild chaos.",
+    "interests": [
+      "BOOKS",
+      "CODING",
+      "TRAVEL"
+    ],
+    "avatar": "🐢",
+    "colour": "mint"
+  },
+  {
+    "_id": "u9",
+    "name": "Vibe Mod",
+    "handle": "vibe.mod",
+    "email": "mod@campusvibe.test",
+    "role": "MODERATOR",
+    "branch": "Team",
+    "year": null,
+    "bio": "Keeping CampusVibe kind. Report anything that isn’t.",
+    "interests": [],
+    "avatar": "🛡️",
+    "colour": "sky"
+  },
+  {
+    "_id": "u10",
+    "name": "Deal Guru",
+    "handle": "free.deals4u",
+    "email": "deals@campusvibe.test",
+    "role": "STUDENT",
+    "branch": "ECE",
+    "year": 1,
+    "bio": "Best offers daily!!!",
+    "interests": [
+      "GAMING"
+    ],
+    "avatar": "🐙",
+    "colour": "lemon"
+  }
+]

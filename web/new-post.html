@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusVibe | New post</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Owner: F2 · Posts. Task steps: weekly-tasks/week-01-responsive-website/README.md -->
+    <!-- Shared navigation (same on every page). -->
+    <nav class="navbar navbar-expand-md navbar-dark navbar-vibe">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">CampusVibe</a>
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feed.html">Feed</a></li>
+                    <li class="nav-item"><a class="nav-link" href="discover.html">Discover</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="new-post.html">New post</a></li>
+                </ul>
+                <span class="navbar-text ms-md-3">@meera.codes</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1>New post</h1>
+
+        <!-- F2 · steps 1 and 2: the composer: your avatar (🐼 on mint), a large text box
+             (label + <textarea>, placeholder "What's happening on campus?"),
+             the counter "0 / 280" under it, and a Post button (it does nothing yet).
+             Keep id="postText", id="counter" and id="postButton" (Week 2 needs them). -->
+        <section class="post-card mb-4">
+            <!-- TODO: composer -->
+        </section>
+
+        <!-- F2 · step 3: "Latest on campus": the 5 newest posts as cards,
+             each with avatar, name, @handle · date, text and a 🔥 Hype count.
+             The 5 posts are in the sketch: weekly-tasks/week-01-responsive-website/wireframes/new-post.png
+             Week 2: your JavaScript will fill this div, so keep the id. -->
+        <h2>Latest on campus</h2>
+        <div id="latest">
+            <!-- TODO: 5 post cards -->
+        </div>
+    </main>
+
+    <footer class="container py-3">
+        <p>CampusVibe · WAD Capstone</p>
+    </footer>
+
+    <!-- Bootstrap's own script powers the ☰ menu (and, from Week 2, the modal and collapse). -->
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <!-- Week 2: add js/data.js, js/helpers.js, js/me.js, js/hype.js and js/new-post.js here. -->
+</body>
+</html>

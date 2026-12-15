@@ -1,0 +1,11 @@
+{
+  "editor.tabSize": 2,
+  "editor.formatOnSave": false,
+  "files.eol": "\n",
+  "liveServer.settings.root": "/web",
+  "liveServer.settings.port": 5500,
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/dist": true
+  }
+}

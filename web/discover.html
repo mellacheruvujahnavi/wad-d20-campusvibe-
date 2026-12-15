@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusVibe | Discover</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Owner: F1 · Profiles. Task steps: weekly-tasks/week-01-responsive-website/README.md -->
+    <!-- Shared navigation (same on every page). -->
+    <nav class="navbar navbar-expand-md navbar-dark navbar-vibe">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">CampusVibe</a>
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feed.html">Feed</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="discover.html">Discover</a></li>
+                    <li class="nav-item"><a class="nav-link" href="new-post.html">New post</a></li>
+                </ul>
+                <span class="navbar-text ms-md-3">@meera.codes</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1>Discover people</h1>
+
+        <!-- F1 · step 1: a search box (label + input, placeholder "Search names or @handles…")
+             and, under it, a row of interest chips with Flexbox:
+             💻 Coding · 🏸 Badminton · 🎧 Music · 🏏 Cricket · 🎨 Art · 📷 Photography
+             Keep id="searchBox" and id="chips" (Week 2 needs them). Use class="chip" for each chip. -->
+        <div class="mb-3">
+            <!-- TODO: search box -->
+        </div>
+        <div id="chips" class="chip-row">
+            <!-- TODO: interest chips -->
+        </div>
+
+        <!-- F1 · steps 2 and 3: 8 person cards in a CSS Grid (1 per row on a phone, 4 on a laptop).
+             Each card: emoji avatar on a colour, name, @handle · branch · Year, interest chips, a Follow button.
+             The 8 people to type in are in the sketch: weekly-tasks/week-01-responsive-website/wireframes/discover.png
+             Week 2: your JavaScript will fill this div, so keep the id. -->
+        <div id="people" class="people-grid">
+            <!-- TODO: 8 person cards -->
+        </div>
+    </main>
+
+    <footer class="container py-3">
+        <p>CampusVibe · WAD Capstone</p>
+    </footer>
+
+    <!-- Bootstrap's own script powers the ☰ menu (and, from Week 2, the modal and collapse). -->
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <!-- Week 2: add js/data.js, js/helpers.js, js/me.js and js/discover.js here. -->
+</body>
+</html>

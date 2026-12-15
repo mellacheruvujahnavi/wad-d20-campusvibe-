@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "r1",
+    "postId": "s37",
+    "reporterId": "u3",
+    "status": "OPEN",
+    "createdAt": "2026-12-10T08:00:00Z"
+  },
+  {
+    "_id": "r2",
+    "postId": "s40",
+    "reporterId": "u5",
+    "status": "OPEN",
+    "createdAt": "2026-12-10T08:00:00Z"
+  }
+]

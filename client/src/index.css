@@ -1,0 +1,24 @@
+/* CampusVibe colours (same as web/css/style.css). Change anything: the styling is yours. */
+:root {
+  --vibe-indigo: #6366F1;
+  --vibe-indigo-dark: #4F46E5;
+  --vibe-navy: #1E1B4B;
+  --vibe-soft: #EEF2FF;
+  --vibe-line: #E4E3EE;
+}
+body { font-family: system-ui, sans-serif; color: var(--vibe-navy); background: #F8FAFC; }
+.navbar-vibe { background: var(--vibe-navy); }
+.navbar-vibe .navbar-brand { color: #ffffff; font-weight: 700; }
+.btn-vibe { background: var(--vibe-indigo); color: #ffffff; border: none; }
+.btn-vibe:hover { background: var(--vibe-indigo-dark); color: #ffffff; }
+.person-card, .post-card { background: #ffffff; border: 1px solid var(--vibe-line); border-radius: 12px; padding: 12px; }
+.avatar { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; font-size: 22px; }
+.avatar.mint { background: #D9F4EA; }   .avatar.peach { background: #FFE3D3; }  .avatar.lilac { background: #EDE3FF; }
+.avatar.sky { background: #DCEAFF; }    .avatar.lemon { background: #FFF1B8; }  .avatar.pink { background: #FFE0EC; }
+.handle { color: #6c757d; font-size: 0.9em; }
+.chip { display: inline-block; border: 1px solid var(--vibe-line); border-radius: 99px; padding: 2px 10px; margin: 2px; font-size: 0.85em; background: #fff; }
+.chip.on { background: var(--vibe-soft); border-color: var(--vibe-indigo); }
+.counter.too-long { color: #DC2626; font-weight: 700; }
+.hype { border: none; background: none; transition: transform 0.2s; }
+.hype.on { transform: scale(1.15); color: var(--vibe-indigo-dark); font-weight: 700; }
+.post-text { white-space: pre-line; }   /* plain text, line breaks kept */
