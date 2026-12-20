@@ -1,0 +1,90 @@
+[
+  {
+    "followerId": "u1",
+    "followingId": "u2"
+  },
+  {
+    "followerId": "u1",
+    "followingId": "u3"
+  },
+  {
+    "followerId": "u1",
+    "followingId": "u6"
+  },
+  {
+    "followerId": "u1",
+    "followingId": "u7"
+  },
+  {
+    "followerId": "u2",
+    "followingId": "u6"
+  },
+  {
+    "followerId": "u2",
+    "followingId": "u8"
+  },
+  {
+    "followerId": "u2",
+    "followingId": "u7"
+  },
+  {
+    "followerId": "u3",
+    "followingId": "u7"
+  },
+  {
+    "followerId": "u3",
+    "followingId": "u5"
+  },
+  {
+    "followerId": "u3",
+    "followingId": "u1"
+  },
+  {
+    "followerId": "u4",
+    "followingId": "u5"
+  },
+  {
+    "followerId": "u4",
+    "followingId": "u8"
+  },
+  {
+    "followerId": "u5",
+    "followingId": "u3"
+  },
+  {
+    "followerId": "u5",
+    "followingId": "u4"
+  },
+  {
+    "followerId": "u5",
+    "followingId": "u8"
+  },
+  {
+    "followerId": "u6",
+    "followingId": "u2"
+  },
+  {
+    "followerId": "u6",
+    "followingId": "u8"
+  },
+  {
+    "followerId": "u7",
+    "followingId": "u3"
+  },
+  {
+    "followerId": "u7",
+    "followingId": "u2"
+  },
+  {
+    "followerId": "u7",
+    "followingId": "u8"
+  },
+  {
+    "followerId": "u7",
+    "followingId": "u1"
+  },
+  {
+    "followerId": "u8",
+    "followingId": "u2"
+  }
+]
