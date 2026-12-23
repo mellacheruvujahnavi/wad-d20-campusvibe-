@@ -36,6 +36,9 @@
              Keep id="tabFollowing" and id="tabTrending" (Week 2 needs them). -->
         <ul class="nav nav-tabs mb-3">
             <!-- TODO: the two tabs -->
+<li class="nav-item">
+  <a class="nav-link active" id="tabFollowing" href="#" style="background-color: #4b47e6; color: white;">Following</a></li>
+            <li class="nav-item"><a class="nav-link" id="tabTrending" href="#">🔥 Trending</a></li>
         </ul>
 
         <!-- F3 · step 2: 5 post cards (Flexbox inside each card): avatar, name, @handle · date, text,
@@ -44,10 +47,68 @@
              Week 2: your JavaScript will fill this div, so keep the id. -->
         <div id="feed">
             <!-- TODO: 5 post cards -->
+             <article class="post-card mb-3">
+  <div class="d-flex gap-2 align-items-center">
+    <span class="avatar pink">🦄</span>
+    <div><b>Sneha Iyer</b> <span class="handle">@sneha.designs · 9 Dec</span></div>
+  </div>
+  <p class="mt-2 mb-1">Made a dark-mode version of our timetable. Your eyes at 11 p.m.…</p>
+  <div class="d-flex justify-content-between">
+    <span>🔥 Hype · 2</span>
+    <span>⚑ Report</span>
+  </div>
+</article>
+<article class="post-card mb-3">
+  <div class="d-flex gap-2 align-items-center">
+    <span class="avatar pink">🦄</span>
+    <div><b>Ananya Rao</b> <span class="handle">@ananya.r · 8 Dec</span></div>
+  </div>
+  <p class="mt-2 mb-1">Ananya's exam survival kit:one playlist,one water bottle,zero…</p>
+  <div class="d-flex justify-content-between">
+    <span>🔥 Hype · 2</span>
+    <span>⚑ Report</span>
+  </div>
+</article>
+  <article class="post-card mb-3">
+  <div class="d-flex gap-2 align-items-center">
+    <span class="avatar pink">🦄</span>
+    <div><b>Karthik Reddy</b> <span class="handle">@karthik.k · 8 Dec</span></div>
+  </div>
+  <p class="mt-2 mb-1">Gym at 6 a.m. is peaceful.Gym at 6 p.m. is a festival.Choose…</p>
+  <div class="d-flex justify-content-between">
+    <span>🔥 Hype · 2</span>
+    <span>⚑ Report</span>
+  </div>
+  </article>
+  <article class="post-card mb-3">
+  <div class="d-flex gap-2 align-items-center">
+    <span class="avatar pink">🦄</span>
+    <div><b>Rahul Varma</b> <span class="handle">@rahul.dev · 7 Dec</span></div>
+  </div>
+  <p class="mt-2 mb-1">Hackathon this Saturday!24 hours,free food,prizes for…</p>
+  <div class="d-flex justify-content-between">
+    <span>🔥 Hype · 6</span>
+    <span>⚑ Report</span>
+  </div>
+  </article>
+  <article class="post-card mb-3">
+  <div class="d-flex gap-2 align-items-center">
+    <span class="avatar pink">🦄</span>
+    <div><b>Sneha Iyer</b> <span class="handle">@sneha.designs · 6 Dec</span></div>
+  </div>
+  <p class="mt-2 mb-1">Free UI tip:8 px spacing everywhere. Your app instantly looks more…</p>
+  <div class="d-flex justify-content-between">
+    <span>🔥 Hype · 4</span>
+    <span>⚑ Report</span>
+  </div>
+</article>
         </div>
 
         <!-- F3 · step 3: a "Load more" button under the list (it does nothing yet). -->
         <!-- TODO: Load more -->
+        <div class="text-center mt-3">
+            <button class="btn btn-outline-primary">Load more</button>
+        </div>
     </main>
 
     <footer class="container py-3">
